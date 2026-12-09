@@ -25,7 +25,7 @@ LDFLAGS := -s -w -X main.version=$(VERSION) -X main.commit=$(COMMIT) -X main.dat
 
 # ---- Pinned tool versions ---------------------------------------------------
 # renovate: datasource=github-releases depName=golangci/golangci-lint
-GOLANGCI_LINT_VERSION := v2.15.0
+GOLANGCI_LINT_VERSION := v2.16.0
 # renovate: datasource=github-releases depName=goreleaser/goreleaser
 GORELEASER_VERSION    := v2.20.5
 # renovate: datasource=github-releases depName=gotestyourself/gotestsum
